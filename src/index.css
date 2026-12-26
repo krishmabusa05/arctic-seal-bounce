@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    background-color: #0b3a66;
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Fredoka', 'Nunito', system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.game-canvas-touch {
+  touch-action: none;
+}
+
+.text-stroke-dark {
+  -webkit-text-stroke: 3px #0c2d4d;
+  paint-order: stroke fill;
+  text-shadow: 0 3px 0 rgba(12, 45, 77, 0.45);
+}
+
+.text-stroke-sm {
+  -webkit-text-stroke: 2px #0c2d4d;
+  paint-order: stroke fill;
+  text-shadow: 0 2px 0 rgba(12, 45, 77, 0.35);
+}
+
+@keyframes max-power-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 2px rgba(255, 224, 102, 0.9), 0 0 18px 3px rgba(255, 196, 46, 0.72), 0 3px 0 rgba(10, 37, 64, 0.45);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 0 3px rgba(255, 245, 180, 1), 0 0 28px 6px rgba(255, 168, 36, 0.95), 0 3px 0 rgba(10, 37, 64, 0.45);
+    transform: scale(1.03);
+  }
+}
+
+.power-bar-max {
+  animation: max-power-pulse 0.48s ease-in-out infinite;
+  border-color: #ffe066 !important;
+}
+
+@keyframes max-power-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.power-fill-max {
+  background-image: linear-gradient(90deg, #ff922b 0%, #ffe066 32%, #ffffff 50%, #ffe066 68%, #ff922b 100%);
+  background-size: 200% 100%;
+  animation: max-power-shimmer 0.8s linear infinite;
+}
+
+@keyframes ideal-window-glow {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 10px rgba(255, 211, 61, 0.65);
+  }
+  50% {
+    transform: scale(1.06);
+    box-shadow: 0 0 18px rgba(255, 224, 102, 0.95);
+  }
+}
+
+.release-window-active {
+  animation: ideal-window-glow 0.45s ease-in-out infinite;
+}

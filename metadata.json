@@ -1,0 +1,6 @@
+{
+  "name": "Arctic Seal Bounce",
+  "description": "A vertical 2D cartoon arcade game where a friendly Yeti launches Pingu the penguin between towering Arctic ice walls to bounce off cute seals for maximum height.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
